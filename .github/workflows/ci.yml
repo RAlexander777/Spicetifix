@@ -28,3 +28,23 @@ jobs:
           python -m pip install coverage
           python -m coverage run --source=spicetifix -m unittest discover -s tests
           python -m coverage report --skip-covered
+
+  frontend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Run frontend tests
+        run: npm test

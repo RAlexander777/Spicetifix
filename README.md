@@ -50,8 +50,18 @@ Download the latest `Spicetifix.zip` from [Releases](https://github.com/RAlexand
 
 ## 🧪 Running Tests
 
+Python backend:
+
 ```bash
 python -m unittest discover -s tests
+```
+
+Frontend (lint + tests):
+
+```bash
+npm install
+npm run lint
+npm test
 ```
 
 ---
@@ -98,7 +108,7 @@ spicetifix/
 │   └── build_exe.py           # PyInstaller build script
 ├── docs/
 │   └── DESKTOP_APPS_GUIDE.md  # Reusable desktop-app development guide
-├── tests/                     # Unit tests
+├── tests/                     # Unit tests (Python + frontend)
 ├── .github/                   # CI + release workflows
 ├── main.py                    # Entry point (pywebview window + API server)
 ├── pyproject.toml             # Python packaging metadata

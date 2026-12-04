@@ -28,6 +28,11 @@ share/python-wheels/
 *.egg
 MANIFEST
 
+# Node / frontend tooling
+node_modules/
+coverage/
+.vitest/
+
 # PyInstaller / Executables
 *.manifest
 *.spec

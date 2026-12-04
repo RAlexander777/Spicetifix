@@ -50,8 +50,18 @@ Descargá el último `Spicetifix.zip` desde [Releases](https://github.com/RAlexa
 
 ## 🧪 Ejecutar tests
 
+Backend en Python:
+
 ```bash
 python -m unittest discover -s tests
+```
+
+Frontend (lint + tests):
+
+```bash
+npm install
+npm run lint
+npm test
 ```
 
 ---
@@ -98,7 +108,7 @@ spicetifix/
 │   └── build_exe.py           # Script de build con PyInstaller
 ├── docs/
 │   └── DESKTOP_APPS_GUIDE.md  # Guía reutilizable de apps de escritorio
-├── tests/                     # Tests unitarios
+├── tests/                     # Tests unitarios (Python + frontend)
 ├── .github/                   # Workflows de CI + release
 ├── main.py                    # Punto de entrada (ventana pywebview + API)
 ├── pyproject.toml             # Metadatos de empaquetado de Python

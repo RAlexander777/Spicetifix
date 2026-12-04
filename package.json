@@ -1,0 +1,17 @@
+{
+  "name": "spicetifix-frontend",
+  "private": true,
+  "description": "Frontend lint and tests for Spicetifix",
+  "scripts": {
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "jsdom": "^31.0.1",
+    "vitest": "^5.1.2"
+  }
+}
