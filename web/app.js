@@ -1873,7 +1873,6 @@ const STORE_KEYS = {
   filter: 'spicetifix_mp_filter',
   search: 'spicetifix_mp_search',
   sort: 'spicetifix_mp_sort',
-  tab: 'spicetifix_active_tab',
 };
 
 function storeGet(key) {
@@ -1923,7 +1922,6 @@ function switchTab(tabId) {
       renderMarketplaceCatalog();
     }
   }
-  storeSet(STORE_KEYS.tab, tabId);
 }
 
 function renderMarketplaceLoading() {
@@ -2086,8 +2084,8 @@ function restoreMarketplacePrefs() {
     sortSelect.value = sort;
   }
 
-  const tab = storeGet(STORE_KEYS.tab);
-  if (tab === 'marketplace') switchTab('marketplace');
+  // Always start on Control Center (clear any legacy persisted tab).
+  try { localStorage.removeItem('spicetifix_active_tab'); } catch (_) {}
 }
 
 function ensureMarketplaceVersions(items) {

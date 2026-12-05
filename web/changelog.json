@@ -1,5 +1,17 @@
 [
   {
+    "version": "1.7.10",
+    "date": "2026-12-05",
+    "title": "Dynamic SVG logo, UI polish and single-instance fixes",
+    "changes": [
+      "Dynamic theme-aware SVG logo in the UI and Windows EXE icon.",
+      "App always opens on Control Center with the console collapsed by default.",
+      "Per-item Marketplace updates and bounded backup retention.",
+      "Compact themed dialogs/toasts, dialog focus management and visible focus rings.",
+      "Robust single-instance mutex, exact-title window focus and cached /api/status."
+    ]
+  },
+  {
     "version": "1.7.9",
     "date": "2026-11-11",
     "title": "Health fixes, Marketplace updates and hardening",

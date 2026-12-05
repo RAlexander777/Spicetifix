@@ -4,6 +4,22 @@ All notable changes to this project are documented here. The app also shows
 this changelog in the About dialog (see `web/changelog.json`, which mirrors
 this file for the in-app view).
 
+## [1.7.10] - 2026-12-05
+
+### Added
+- Dynamic theme-aware SVG logo in the UI and Windows EXE icon (`logo.ico`).
+- Per-item Marketplace updates and bounded backup retention.
+- Dialog focus management, visible focus rings, and compact themed dialogs/toasts.
+- EXE version resource, pinned dependencies, and frontend lint/Vitest coverage.
+
+### Changed
+- App always opens on Control Center with the console collapsed by default.
+- Updated `README.md` and `README.es.md` with logo, recent features, and AI-assisted development note.
+
+### Fixed
+- Robust single-instance detection via named mutex and exact-title window focus.
+- Cached `/api/status` work and expired config-dir cache for faster status polling.
+
 ## [1.7.9] - 2026-11-11
 
 ### Added

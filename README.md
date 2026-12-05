@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="web/assets/logo.png" alt="Spicetifix Logo" width="140">
+</p>
+
 # ❯ SPICETIFIX
 
 > **Automated Spotify & Spicetify Setup, Extension Manager & Terminal Control Center for Windows.**
@@ -12,16 +16,18 @@ Spicetifix is a minimal, terminal-styled desktop application for installing, con
 
 - **Native Desktop Window** — Runs in a **pywebview** window (WebView2), no browser dependency.
 - **Automated Setup** — Installs Spotify, Spicetify CLI, themes, Marketplace, and configures everything in one click.
-- **Native Marketplace Tab** — Browse, search, and 1-click install/uninstall extensions (e.g. *Adblock*, *Popup Lyrics*, *Full App Display*, *Loopy Loop*, *Bookmark*, *Auto Skip Explicit*) and themes directly as **persistent local files** (`.js`).
-- **Marketplace Updates** — An "Updates" filter lists installed items with a newer release, with "Update all" and sorting (name / recently updated / stars).
+- **Native Marketplace Tab** — Browse, search, and 1-click install/uninstall extensions (e.g. *Adblock*, *Popup Lyrics*, *Full App Display*, *Loopy Loop*, *Bookmark*, *Auto Skip Explicit*) and themes directly as **persistent local files** (`.js`), plus browse Custom Apps.
+- **Marketplace Updates** — An "Updates" filter lists installed items with a newer release, supporting per-item updates, "Update all", loading skeletons, and sorting (name / recently updated / stars).
 - **Persistent Extension Management** — Automatically downloads `.js` files to `Extensions/` and registers them in `config-xpui.ini` & `spicetifix.yaml`, ensuring 100% reboot/cache survival and full ZIP backup compatibility.
-- **Extension Manager** — Auto-detects installed `.js`/`.mjs` extensions with live toggles.
+- **Extension Manager** — Auto-detects installed `.js`/`.mjs` extensions and custom apps with live toggles and version status.
 - **Live Spotify Widget** — Now Playing display with Prev / Play-Pause / Next controls.
-- **14 UI Themes** — Cyber Emerald, Dracula, Amber CRT, Nordic Frost, Matrix Void, Tokyo Night, Catppuccin Mocha, and more.
+- **14 UI Themes** — Cyber Emerald, Dracula, Amber CRT, Nordic Frost, Matrix Void, Tokyo Night, Catppuccin Mocha, and more, with compact themed dialogs and toasts.
+- **Single-Instance & Window Focus** — Named mutex prevents duplicate instances and brings the existing window to the foreground if launched again.
 - **System Recovery** — One-click `spicetify restore backup apply` after Spotify updates.
 - **Health Diagnostics** — Real-time checklist of all system paths, with one-click fix actions (install / change).
-- **Backup & Restore** — Export/import full Spicetify configuration as `.zip`.
-- **Multilingual** — English & Spanish.
+- **Backup & Restore** — Export/import full Spicetify configuration as `.zip`, with automatic safety backups (bounded retention) before install, recover, or uninstall.
+- **Update Checker** — Checks GitHub Releases and downloads the latest `Spicetifix.zip` with a quick "Open folder" action.
+- **Accessibility & Multilingual** — Dialog focus management, visible focus rings, `prefers-reduced-motion` support, live status announcements, and full English & Spanish UI.
 
 ---
 
@@ -97,6 +103,9 @@ spicetifix/
 │   │   ├── updater.py         # GitHub release check & ZIP download
 │   │   └── utils.py           # Helpers
 ├── web/
+│   ├── assets/
+│   │   ├── logo.png           # Application logo
+│   │   └── logo.ico           # Windows executable icon
 │   ├── index.html             # Main UI (loaded in pywebview window)
 │   ├── app.js                 # Frontend logic
 │   ├── style.css              # Terminal-styled CSS
@@ -116,6 +125,12 @@ spicetifix/
 ├── spicetifix.yaml.example    # Example config (live copy: %APPDATA%\Spicetifix\spicetifix.yaml)
 └── LICENSE                    # MIT License
 ```
+
+---
+
+## 🤖 AI-Assisted Development
+
+This project was developed with the support of AI models (**Deepseek 4.1 flash** and **Gemini 3.8 flash**), which assisted with code implementation, refactoring, test coverage, and documentation under the author's direction and review.
 
 ---
 

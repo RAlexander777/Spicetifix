@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="web/assets/logo.png" alt="Spicetifix Logo" width="140">
+</p>
+
 # ❯ SPICETIFIX
 
 > **Instalación automatizada de Spotify y Spicetify, gestor de extensiones y centro de control tipo terminal para Windows.**
@@ -12,16 +16,18 @@ Spicetifix es una aplicación de escritorio minimalista con estilo de terminal p
 
 - **Ventana nativa de escritorio** — Corre en una ventana **pywebview** (WebView2), sin depender del navegador.
 - **Instalación automatizada** — Instala Spotify, Spicetify CLI, temas y Marketplace, y configura todo con un clic.
-- **Pestaña Marketplace nativa** — Explorá, buscá e instalá/desinstalá extensiones (por ejemplo *Adblock*, *Popup Lyrics*, *Full App Display*, *Loopy Loop*, *Bookmark*, *Auto Skip Explicit*) y temas con un clic, como **archivos locales persistentes** (`.js`).
-- **Actualizaciones del Marketplace** — Un filtro "Updates" lista los elementos instalados con una versión más nueva, con "Update all" y orden (nombre / actualizados recientemente / estrellas).
+- **Pestaña Marketplace nativa** — Explorá, buscá e instalá/desinstalá extensiones (por ejemplo *Adblock*, *Popup Lyrics*, *Full App Display*, *Loopy Loop*, *Bookmark*, *Auto Skip Explicit*) y temas con un clic, como **archivos locales persistentes** (`.js`), además de explorar Custom Apps.
+- **Actualizaciones del Marketplace** — Un filtro "Updates" lista los elementos instalados con una versión más nueva, con actualización individual por ítem, "Update all", skeletons de carga y orden (nombre / actualizados recientemente / estrellas).
 - **Gestión persistente de extensiones** — Descarga los `.js` a `Extensions/` y los registra en `config-xpui.ini` y `spicetify.yaml`, garantizando que sobrevivan a reinicios/caché y compatibilidad total con el respaldo ZIP.
-- **Gestor de extensiones** — Detecta automáticamente extensiones `.js`/`.mjs` instaladas con interruptores en vivo.
+- **Gestor de extensiones** — Detecta automáticamente extensiones `.js`/`.mjs` y custom apps instaladas con interruptores en vivo y estado de versión.
 - **Widget de Spotify en vivo** — Now Playing con controles Anterior / Reproducir-Pausar / Siguiente.
-- **14 temas de interfaz** — Cyber Emerald, Dracula, Amber CRT, Nordic Frost, Matrix Void, Tokyo Night, Catppuccin Mocha, y más.
+- **14 temas de interfaz** — Cyber Emerald, Dracula, Amber CRT, Nordic Frost, Matrix Void, Tokyo Night, Catppuccin Mocha, y más, con diálogos y notificaciones compactas adaptadas al tema.
+- **Instancia única y foco de ventana** — Un mutex con nombre evita instancias duplicadas y trae la ventana existente al frente si se vuelve a abrir.
 - **Recuperación del sistema** — `spicetify restore backup apply` con un clic tras actualizaciones de Spotify.
 - **Diagnóstico del sistema** — Checklist en tiempo real de todas las rutas del sistema, con acciones de reparación en un clic (instalar / cambiar).
-- **Backup y restauración** — Exportá/importá toda la configuración de Spicetify como `.zip`.
-- **Multiidioma** — Inglés y Español.
+- **Backup y restauración** — Exportá/importá toda la configuración de Spicetify como `.zip`, con respaldos de seguridad automáticos (retención acotada) antes de instalar, recuperar o desinstalar.
+- **Comprobador de actualizaciones** — Consulta GitHub Releases y descarga el último `Spicetifix.zip` con acceso directo para abrir la carpeta.
+- **Accesibilidad y multiidioma** — Gestión de foco en diálogos, anillos de foco visibles, soporte para `prefers-reduced-motion`, anuncios de estado en vivo e interfaz completa en Inglés y Español.
 
 ---
 
@@ -97,6 +103,9 @@ spicetifix/
 │   │   ├── updater.py         # Chequeo de releases de GitHub y descarga del ZIP
 │   │   └── utils.py           # Utilidades
 ├── web/
+│   ├── assets/
+│   │   ├── logo.png           # Logo de la aplicación
+│   │   └── logo.ico           # Ícono del ejecutable en Windows
 │   ├── index.html             # UI principal (cargada en la ventana pywebview)
 │   ├── app.js                 # Lógica del frontend
 │   ├── style.css              # CSS estilo terminal
@@ -116,6 +125,12 @@ spicetifix/
 ├── spicetifix.yaml.example    # Config de ejemplo (copia viva: %APPDATA%\Spicetifix\spicetifix.yaml)
 └── LICENSE                    # Licencia MIT
 ```
+
+---
+
+## 🤖 Desarrollo asistido por IA
+
+Este proyecto contó con el apoyo de modelos de IA (**Deepseek 4.1 flash** y **Gemini 3.8 flash**) para asistir en la implementación de código, refactorización, pruebas y documentación, bajo la dirección y revisión del autor.
 
 ---
 

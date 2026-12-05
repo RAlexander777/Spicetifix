@@ -73,6 +73,7 @@ def build_standalone_exe(console=False):
     project_root = Path(__file__).resolve().parent.parent
     main_script = project_root / "main.py"
     web_dir = project_root / "web"
+    icon_path = web_dir / "assets" / "logo.ico"
     dist_dir = project_root / "dist"
     app_name = "Spicetifix"
 
@@ -105,6 +106,9 @@ def build_standalone_exe(console=False):
         "--exclude-module=Pyside6",
         str(main_script),
     ]
+
+    if icon_path.exists():
+        cmd.insert(cmd.index("--version-file=" + str(version_file)), f"--icon={icon_path}")
 
     if not console:
         cmd.insert(cmd.index("--clean") + 1, "--windowed")
