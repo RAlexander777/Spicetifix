@@ -128,6 +128,13 @@ spicetifix/
 
 ---
 
+## 🔗 Créditos y enlaces
+
+- **Spotify** — [spotify.com](https://www.spotify.com)
+- **Spicetify** — [spicetify.app](https://spicetify.app)
+
+---
+
 ## 🤖 Desarrollo asistido por IA
 
 Este proyecto contó con el apoyo de modelos de IA (**Deepseek 4.1 flash** y **Gemini 3.8 flash**) para asistir en la implementación de código, refactorización, pruebas y documentación, bajo la dirección y revisión del autor.
