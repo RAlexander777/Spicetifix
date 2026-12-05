@@ -16,7 +16,7 @@ Spicetifix es una aplicación de escritorio minimalista con estilo de terminal p
 
 - **Ventana nativa de escritorio** — Corre en una ventana **pywebview** (WebView2), sin depender del navegador.
 - **Instalación automatizada** — Instala Spotify, Spicetify CLI, temas y Marketplace, y configura todo con un clic.
-- **Pestaña Marketplace nativa** — Explorá, buscá e instalá/desinstalá extensiones (por ejemplo *Adblock*, *Popup Lyrics*, *Full App Display*, *Loopy Loop*, *Bookmark*, *Auto Skip Explicit*) y temas con un clic, como **archivos locales persistentes** (`.js`), además de explorar Custom Apps.
+- **Pestaña Marketplace nativa** — Explora, busca e instala/desinstala extensiones (por ejemplo *Adblock*, *Popup Lyrics*, *Full App Display*, *Loopy Loop*, *Bookmark*, *Auto Skip Explicit*) y temas con un clic, como **archivos locales persistentes** (`.js`), además de explorar Custom Apps.
 - **Actualizaciones del Marketplace** — Un filtro "Updates" lista los elementos instalados con una versión más nueva, con actualización individual por ítem, "Update all", skeletons de carga y orden (nombre / actualizados recientemente / estrellas).
 - **Gestión persistente de extensiones** — Descarga los `.js` a `Extensions/` y los registra en `config-xpui.ini` y `spicetify.yaml`, garantizando que sobrevivan a reinicios/caché y compatibilidad total con el respaldo ZIP.
 - **Gestor de extensiones** — Detecta automáticamente extensiones `.js`/`.mjs` y custom apps instaladas con interruptores en vivo y estado de versión.
@@ -25,7 +25,7 @@ Spicetifix es una aplicación de escritorio minimalista con estilo de terminal p
 - **Instancia única y foco de ventana** — Un mutex con nombre evita instancias duplicadas y trae la ventana existente al frente si se vuelve a abrir.
 - **Recuperación del sistema** — `spicetify restore backup apply` con un clic tras actualizaciones de Spotify.
 - **Diagnóstico del sistema** — Checklist en tiempo real de todas las rutas del sistema, con acciones de reparación en un clic (instalar / cambiar).
-- **Backup y restauración** — Exportá/importá toda la configuración de Spicetify como `.zip`, con respaldos de seguridad automáticos (retención acotada) antes de instalar, recuperar o desinstalar.
+- **Backup y restauración** — Exporta/importa toda la configuración de Spicetify como `.zip`, con respaldos de seguridad automáticos (retención acotada) antes de instalar, recuperar o desinstalar.
 - **Comprobador de actualizaciones** — Consulta GitHub Releases y descarga el último `Spicetifix.zip` con acceso directo para abrir la carpeta.
 - **Accesibilidad y multiidioma** — Gestión de foco en diálogos, anillos de foco visibles, soporte para `prefers-reduced-motion`, anuncios de estado en vivo e interfaz completa en Inglés y Español.
 
@@ -45,12 +45,12 @@ python main.py
 ```
 
 Ejecutar `python main.py` abre una **ventana nativa de pywebview** (WebView2). Si falta el runtime de
-WebView2, usa un navegador como respaldo (modo `--app`). También podés visitar `http://127.0.0.1:8765`
+WebView2, usa un navegador como respaldo (modo `--app`). También puedes visitar `http://127.0.0.1:8765`
 directamente en cualquier navegador.
 
 ### Opción 2: Descargar el EXE portable
 
-Descargá el último `Spicetifix.zip` desde [Releases](https://github.com/RAlexander777/Spicetifix/releases), descomprimilo y ejecutá `Spicetifix.exe`.
+Descarga el último `Spicetifix.zip` desde [Releases](https://github.com/RAlexander777/Spicetifix/releases), descomprímelo y ejecuta `Spicetifix.exe`.
 
 ---
 
@@ -100,7 +100,7 @@ spicetifix/
 │   │   ├── spotify_control.py # Controles de Spotify vía Win32
 │   │   ├── themer.py          # Gestor de temas de Spicetify
 │   │   ├── ui_theme.py        # Paletas de temas de la interfaz
-│   │   ├── updater.py         # Chequeo de releases de GitHub y descarga del ZIP
+│   │   ├── updater.py         # Comprobación de releases de GitHub y descarga del ZIP
 │   │   └── utils.py           # Utilidades
 ├── web/
 │   ├── assets/
@@ -140,4 +140,4 @@ Distribuido bajo la **Licencia MIT**. Ver [`LICENSE`](LICENSE) para más detalle
 
 **Autor:** [RAlexander777](https://github.com/RAlexander777) · Copyright (c) 2026 RAlexander777
 
-Si usás, hacés fork o construís sobre este proyecto, mantené el aviso de copyright y acreditá al autor.
+Si usas, haces fork o construyes sobre este proyecto, mantén el aviso de copyright y acredita al autor.
